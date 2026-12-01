@@ -39,10 +39,10 @@ public class Main extends javax.swing.JFrame {
         setTitle("Estacionamento");
         setResizable(false);
 
-        jPanel1.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1.setBackground(new java.awt.Color(144, 144, 144));
 
         jLabel1.setFont(new java.awt.Font("Arial Black", 0, 20));
-        jLabel1.setForeground(new java.awt.Color(204, 102, 0));
+        jLabel1.setForeground(new java.awt.Color(25, 45, 24));
         jLabel1.setText("Cadastramento de veículos");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
@@ -61,7 +61,7 @@ public class Main extends javax.swing.JFrame {
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
-        jPanel2.setBackground(new java.awt.Color(204, 204, 204));
+        jPanel2.setBackground(new java.awt.Color(90, 94, 94));
 
         jLabel2.setText("Placa");
         jLabel3.setText("Cor");
@@ -70,7 +70,7 @@ public class Main extends javax.swing.JFrame {
         lblMensagem.setFont(new java.awt.Font("Arial Black", 0, 14));
         lblMensagem.setForeground(new java.awt.Color(255, 102, 102));
 
-        jPanel3.setBackground(new java.awt.Color(204, 204, 204));
+        jPanel3.setBackground(new java.awt.Color(21, 22, 224));
 
         btnIncluir.setText("Incluir");
         btnIncluir.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -145,7 +145,7 @@ public class Main extends javax.swing.JFrame {
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
-        jPanel4.setBackground(new java.awt.Color(204, 204, 204));
+        jPanel4.setBackground(new java.awt.Color(104, 224, 104));
 
         tblConsulta.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
